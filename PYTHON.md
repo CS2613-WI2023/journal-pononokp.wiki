@@ -1,7 +1,7 @@
-**# PYTHON**
+# **PYTHON**
 This is a journal that contains things I learnt from the python block one. This was my first time using python in-depth so I discovered quite a few interesting concepts
 
-**## Syntax and semantics:**
+## **Syntax and semantics:**
 As a beginner, I learned the basic syntax of the Python language, including how to use variables, control flow statements, and basic data types. One handy aspect of Python is its use of white-space to indicate code blocks, which makes the code more readable. However, this can also be abused if not used consistently throughout the code. Additionally, I learned that Python is considered to be easier than other languages because there is no need to use a semicolon after each line of code. There is no need to open and close condition statements and functions as the indentation does it for you. Python also automatically assigns variable types, which eliminates the need for explicit type declarations. Loops are easier to make as you can asses elements on the list directly instead of using a counter.
 
 ## **Data Structures and Libraries:**
@@ -10,5 +10,5 @@ I learned about Python's built-in data structures such as lists, tuples, and dic
 ## **Supported Paradigms:**
 Python supports several programming paradigms, including object-oriented, functional, and procedural programming. I learned about using Python as an object-oriented programming language, including creating classes and objects. I also learned about pytest, a library for unit testing, which can be used to test individual functions or methods in a program. I practiced writing functions in Python, including defining parameters and return values. The language also supports both imperative and declarative programming styles. It uses a dynamic type system, and supports concepts such as polymorphism and inheritance. Python passes by reference and supports garbage collection for managing memory. Python also support decorators, generators and list comprehension which are powerful features.
 
-**## Under the Hood:**
+## **Under the Hood:**
 Python is an interpreted language, which means that the code is executed line by line by the interpreter rather than being compiled into machine code. The interpreter also manages memory through garbage collection. Python is good at interfacing with other languages and programs and is commonly used for scripting and automation tasks.

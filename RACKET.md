@@ -1,5 +1,5 @@
 # **Introduction**:
-Racket is a high-level, general-purpose programming language that is widely used in the field of computer science and education. It was created in the 1990s by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt, and Shriram Krishnamurthi, and is known for its emphasis on functional programming and its powerful macro system [[my internal link|internal-ref]]. Racket is a descendant of the Scheme programming language, and is often used in teaching introductory computer science courses due to its simple syntax and easy-to-understand semantics. It can also be used for a wide range of applications, including web development, game development, and scientific computing.
+Racket is a high-level, general-purpose programming language that is widely used in the field of computer science and education. It was created in the 1990s by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt, and Shriram Krishnamurthi, and is known for its emphasis on functional programming and its powerful macro system [[my internal link|[internal-ref]](https://en.wikipedia.org/wiki/Racket_(programming_language))]. Racket is a descendant of the Scheme programming language, and is often used in teaching introductory computer science courses due to its simple syntax and easy-to-understand semantics. It can also be used for a wide range of applications, including web development, game development, and scientific computing.
 
 # **Body**:
 Syntax and Semantics:
@@ -19,7 +19,7 @@ Here are some examples of defining values in Racket:
 `(define z #t)`
 
 ## **Operators**:
-Racket supports a wide range of operators, including arithmetic operators, comparison operators, and logical operators. Racket also provides support for complex numbers, and has built-in functions for performing mathematical operations such as square roots, exponentiation, and trigonometric functions. Here are some examples of using operators in Racket:
+Racket supports a wide range of operators, including arithmetic operators, comparison operators, and logical operators. Racket also provides support for complex numbers, and has built-in functions for performing mathematical operations such as square roots, exponentiation, and trigonometric functions[[my internal link|[internal-ref]](https://en.wikipedia.org/wiki/Racket_(programming_language))]. Here are some examples of using operators in Racket:
 
 `(+ 1 2 3) ; Output: 6`
 `(< 2 3) ; Output: #t`
@@ -27,9 +27,9 @@ Racket supports a wide range of operators, including arithmetic operators, compa
 `(expt 2 3) ; Output: 8`
 
 ## **Data Structures and Libraries**:
-Racket provides a wide range of built-in data structures, including lists, vectors, sets, and hash tables. These data structures can be manipulated using various built-in functions, such as cons, car, cdr, and list-ref for working with lists. Racket also provides a powerful macro system, which allows for the creation of new syntax and can be used to create domain-specific languages [[my internal link|internal-ref]].
+Racket provides a wide range of built-in data structures, including lists, vectors, sets, and hash tables. These data structures can be manipulated using various built-in functions, such as cons, car, cdr, and list-ref for working with lists. Racket also provides a powerful macro system, which allows for the creation of new syntax and can be used to create domain-specific languages [[my internal link|[internal-ref](https://en.wikipedia.org/wiki/Racket_(programming_language))]].
 
-In addition to its built-in data structures, Racket also has a rich library ecosystem, including libraries for web development (such as the Racket web server), game development (such as the 2htdp/universe library), and scientific computing (such as the math and physics libraries). Here's an example of using the math library to calculate the factorial of a number:
+In addition to its built-in data structures, Racket also has a rich library ecosystem, including libraries for web development (such as the Racket web server), game development (such as the 2htdp/universe library), [[my internal link|[internal-ref]](https://en.wikipedia.org/wiki/Racket_(programming_language))]and scientific computing (such as the math and physics libraries). Here's an example of using the math library to calculate the factorial of a number:
 
 <pre><code>(require math)
 
@@ -41,7 +41,7 @@ In addition to its built-in data structures, Racket also has a rich library ecos
 (factorial 5) ; Output: 120</code></pre>
 
 ## **Supported Paradigms**:
-Racket is a multi-paradigm language that supports a wide range of programming styles, including functional programming, object-oriented programming, and procedural programming. Racket has a strong emphasis on functional programming, and provides support for higher-order functions, closures, and tail recursion optimization. Here's an example of using higher-order functions in Racket:
+Racket is a multi-paradigm language that supports a wide range of programming styles, including functional programming, object-oriented programming, and procedural programming. Racket has a strong emphasis on functional programming, and provides support for higher-order functions, closures, and tail recursion optimization[[my internal link|[internal-ref]](https://en.wikipedia.org/wiki/Racket_(programming_language))]. Here's an example of using higher-order functions in Racket:
 
 <pre><code>(define (map f lst)
 (if (null? lst)
@@ -51,6 +51,8 @@ Racket is a multi-paradigm language that supports a wide range of programming st
 ## **Under the Hood**:
 
 Racket is a high-level, general-purpose programming language that is based on the Lisp family of languages. It is a compiled language, which means that the code is translated into machine code before execution. Racket is dynamically typed, meaning that variable types are determined at runtime. It is built on top of a virtual machine called the Racket Virtual Machine (RVM) that provides automatic memory management and garbage collection.
+![](https://racket-lang.org/img/lang-video.png)
+
 
 Racket has a number of features that make it well-suited for both academic and industrial applications. It has a powerful macro system that allows developers to define new syntax and domain-specific languages. Racket also has a built-in unit testing framework, making it easy to write and run tests for code.
 

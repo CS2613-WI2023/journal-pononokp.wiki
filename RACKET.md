@@ -31,22 +31,22 @@ Racket provides a wide range of built-in data structures, including lists, vecto
 
 In addition to its built-in data structures, Racket also has a rich library ecosystem, including libraries for web development (such as the Racket web server), game development (such as the 2htdp/universe library), and scientific computing (such as the math and physics libraries). Here's an example of using the math library to calculate the factorial of a number:
 
-`(require math)`
+<pre><code>(require math)
 
-`(define (factorial n)`
-`(if (= n 0)`
-`1`
-`(* n (factorial (- n 1)))))`
+(define (factorial n)
+(if (= n 0)
+1
+(* n (factorial (- n 1)))))
 
-`(factorial 5) ; Output: 120`
+(factorial 5) ; Output: 120</code></pre>
 
 ## **Supported Paradigms**:
 Racket is a multi-paradigm language that supports a wide range of programming styles, including functional programming, object-oriented programming, and procedural programming. Racket has a strong emphasis on functional programming, and provides support for higher-order functions, closures, and tail recursion optimization. Here's an example of using higher-order functions in Racket:
 
-`(define (map f lst)`
-`(if (null? lst)`
-`'()`
-`(cons (f (car lst)) (map f (cdr lst)))))`
+<pre><code>(define (map f lst)
+(if (null? lst)
+'()
+(cons (f (car lst)) (map f (cdr lst)))))</code></pre>
 
 ## **Under the Hood**:
 

@@ -7,6 +7,6 @@ MATLAB has a syntax that is relatively easy to learn and understand, especially 
 Here is an example of MATLAB code that calculates the sum of two numbers:
 ```matlab    
 a = 5;
-    b = 7;
-    c = a + b;
-    disp(c);```
+b = 7;
+c = a + b;
+disp(c);```

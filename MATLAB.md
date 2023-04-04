@@ -9,4 +9,5 @@ Here is an example of MATLAB code that calculates the sum of two numbers:
 a = 5;
 b = 7;
 c = a + b;
-disp(c);```
+disp(c);
+```

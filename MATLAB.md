@@ -11,3 +11,13 @@ b = 7;
 c = a + b;
 disp(c);
 ```
+This code assigns the values 5 and 7 to the variables a and b, respectively. It then adds the two variables together and assigns the result to the variable c. Finally, it uses the disp function to display the value of c.
+
+MATLAB is also known for its powerful built-in functions and operators, which make it easy to perform complex calculations. Here is an example of MATLAB code that calculates the sine of a number:
+```matlab
+x = 0:pi/100:2*pi;
+y = sin(x);
+plot(x,y);
+```
+Other operators include:
+

@@ -1,5 +1,5 @@
 # **INTRODUCTION**
-MATLAB is a high-level programming language developed by MathWorks that is widely used in scientific and engineering applications. As a language that is primarily used for numerical computation, it has some unique features and capabilities that make it a powerful tool for data analysis, modeling, and visualization.
+MATLAB is a high-level programming language developed by MathWorks that is widely used in scientific and engineering applications. As a language that is primarily used for numerical computation, it has some unique features and capabilities that make it a powerful tool for data analysis, modeling, and visualization. MATLAB allows [matrix](https://en.wikipedia.org/wiki/Matrix_(mathematics)) manipulations, plotting of [functions](https://en.wikipedia.org/wiki/Function_(mathematics)) and data, implementation of [algorithms](https://en.wikipedia.org/wiki/Algorithm), creation of [user interfaces](https://en.wikipedia.org/wiki/User_interface), and interfacing with programs written in other language
 
 # **BODY**
 ## **Syntax and Semantics:**

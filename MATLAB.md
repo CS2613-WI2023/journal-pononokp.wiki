@@ -5,7 +5,8 @@ MATLAB is a high-level programming language developed by MathWorks that is widel
 ## **Syntax and Semantics:**
 MATLAB has a syntax that is relatively easy to learn and understand, especially for those who have a background in mathematics or engineering. The language uses a command-line interface, allowing users to enter commands and see immediate results. The syntax is straightforward, and the language supports programming constructs such as conditional statements, loops, functions, and arrays, which are useful for manipulating data and performing calculations. MATLAB is also known for its powerful built-in functions and operators, which make it easy to perform complex calculations.
 Here is an example of MATLAB code that calculates the sum of two numbers:
-    a = 5;
+'''Matlab    
+a = 5;
     b = 7;
     c = a + b;
-    disp(c);
+    disp(c);'''

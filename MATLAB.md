@@ -20,4 +20,7 @@ y = sin(x);
 plot(x,y);
 ```
 Other operators include:
+* Arithmetic Operators (+, -, *, /). They are used for computing values.
+* Logic Operators (|, &, ||, &&). They are used for logical comparisons.
+* Relational Operators(>, <, ==, >=, <=). It is used for relational comparisons.
 

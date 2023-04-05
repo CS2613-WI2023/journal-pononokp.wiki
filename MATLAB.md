@@ -106,6 +106,8 @@ title('Original Image');
 subplot(1,2,2), imshow(filtered);
 title('Filtered Image');
 ```
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFSyVqrra0lEkrlFfRjXTncWbLGCdQwK2lJQ&usqp=CAU)
+
 ## **Supported Paradigms:**
 MATLAB supports several programming paradigms, including procedural, functional, object-oriented, and declarative programming [[my internal link|[[internal-ref]](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html)]].
 

@@ -28,6 +28,7 @@ Other operators include [[my internal link|[[internal-ref](https://www.mathworks
 
 ## **Data Structures and Libraries:**
 MATLAB has built-in support for various data types such as scalars, vectors, matrices, and arrays. It also provides many specialized data structures and libraries for signal processing, image processing, optimization, and statistics. These libraries provide ready-to-use functions and tools for complex computations, reducing the time and effort required to write custom code. MATLAB also allows users to create their own custom data structures and classes, making it a flexible language for developing complex applications[[my internal link|[[[internal-ref](https://www.javatpoint.com/working-with-variables-and-arrays-in-matlab)]] [[my internal link|[[[internal-ref](https://www.mathworks.com/help/matlab/data-types.html)]].
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK6pYmKkp3FD8YRgeiN3xLjlOMecynGVbIAg&usqp=CAU).
 ### **Datatypes**
 * Scalars are single numeric values, such as 3 or 5.5. 
 * Vectors are one-dimensional arrays of numeric values, such as [1 2 3] or [0.1 0.2 0.3]. 
